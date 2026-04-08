@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Helpers — 70 Specialized AI Experts For Your Business</title>
+<meta name="description" content="Stop using generic AI. Deploy 70 specialized AI Helpers — one expert for every business job. 70,000+ business owners already use them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #05050a;
+    --surface: #0d0d18;
+    --surface2: #13131f;
+    --border: #1e1e30;
+    --accent: #6c63ff;
+    --accent2: #ff6b6b;
+    --accent3: #43e97b;
+    --text: #f0f0f8;
+    --muted: #7a7a9a;
+    --card: #10101c;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+    font-size: 16px;
+  }
+
+  /* ── NOISE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.35;
+  }
+
+  h1, h2, h3, h4 { font-family: 'Syne', sans-serif; }
+
+  a { text-decoration: none; color: inherit; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 5%;
+    background: rgba(5,5,10,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.2rem;
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  .nav-logo .dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 12px var(--accent);
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 8px var(--accent); }
+    50% { box-shadow: 0 0 20px var(--accent), 0 0 40px var(--accent); }
+  }
+
+  .nav-cta {
+    background: var(--accent);
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.02em;
+    transition: all 0.2s;
+  }
+
+  .nav-cta:hover { background: #8b85ff; transform: translateY(-1px); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    padding: 120px 5% 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Gradient mesh background */
+  .hero::after {
+    content: '';
+    position: absolute;
+    width: 700px; height: 700px;
+    background: radial-gradient(ellipse, rgba(108,99,255,0.15) 0%, transparent 70%);
+    top: 10%; left: 50%; transform: translateX(-50%);
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(108,99,255,0.12);
+    border: 1px solid rgba(108,99,255,0.3);
+    border-radius: 100px;
+    padding: 6px 16px;
+    font-size: 0.8rem;
+    color: #a09dff;
+    font-weight: 500;
+    margin-bottom: 36px;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .hero-badge span { color: var(--accent3); font-weight: 700; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-problem {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: var(--muted);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    animation: fadeUp 0.6s ease 0.1s both;
+  }
+
+  .hero-problem em {
+    color: var(--accent2);
+    font-style: italic;
+  }
+
+  .hero-divider {
+    font-size: 1.5rem; color: var(--muted); margin-bottom: 36px;
+    animation: fadeUp 0.6s ease 0.15s both;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.6rem, 7vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 28px;
+    animation: fadeUp 0.6s ease 0.2s both;
+  }
+
+  .hero h1 .highlight {
+    background: linear-gradient(135deg, var(--accent), #ff6bff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero h1 .num {
+    font-size: clamp(3rem, 9vw, 7rem);
+    display: block;
+    background: linear-gradient(135deg, #fff 30%, var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-sub {
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    color: var(--muted);
+    max-width: 480px;
+    line-height: 1.7;
+    margin-bottom: 48px;
+    animation: fadeUp 0.6s ease 0.3s both;
+  }
+
+  .hero-actions {
+    display: flex; flex-wrap: wrap; gap: 14px;
+    justify-content: center;
+    animation: fadeUp 0.6s ease 0.4s both;
+    margin-bottom: 64px;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+    padding: 16px 36px;
+    border-radius: 10px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    transition: all 0.25s;
+    box-shadow: 0 0 30px rgba(108,99,255,0.35);
+  }
+
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 50px rgba(108,99,255,0.5); background: #7d76ff; }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--text);
+    padding: 16px 36px;
+    border-radius: 10px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    transition: all 0.25s;
+  }
+
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+
+  .hero-social-proof {
+    animation: fadeUp 0.6s ease 0.5s both;
+    color: var(--muted);
+    font-size: 0.85rem;
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
+  }
+
+  .avatars {
+    display: flex;
+  }
+
+  .avatars span {
+    width: 32px; height: 32px; border-radius: 50%;
+    border: 2px solid var(--bg);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.75rem; font-weight: 700;
+    margin-left: -8px;
+    background: linear-gradient(135deg, var(--accent), #ff6bff);
+  }
+
+  .avatars span:first-child { margin-left: 0; }
+
+  /* ── SCROLL TICKER ── */
+  .ticker-wrap {
+    overflow: hidden;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+    background: var(--surface);
+  }
+
+  .ticker {
+    display: flex; gap: 60px;
+    animation: ticker 30s linear infinite;
+    white-space: nowrap;
+  }
+
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  .ticker-item {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 0.8rem; color: var(--muted); font-weight: 500;
+    flex-shrink: 0;
+  }
+
+  .ticker-item .icon { font-size: 1rem; }
+
+  /* ── SECTION BASE ── */
+  section { padding: 90px 5%; }
+  .section-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  .section-title {
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+  }
+
+  .section-desc {
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    max-width: 540px;
+  }
+
+  /* ── PROBLEM/SOLUTION ── */
+  .problem-solution {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 18px;
+    overflow: hidden;
+  }
+
+  .ps-card {
+    background: var(--card);
+    padding: 40px;
+  }
+
+  .ps-card h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  .ps-card.bad h3 { color: var(--accent2); }
+  .ps-card.good h3 { color: var(--accent3); }
+
+  .ps-card ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+
+  .ps-card ul li {
+    font-size: 0.92rem;
+    color: var(--muted);
+    display: flex; align-items: flex-start; gap: 10px;
+    line-height: 1.5;
+  }
+
+  .ps-card.bad ul li::before { content: '✗'; color: var(--accent2); font-weight: 700; flex-shrink: 0; }
+  .ps-card.good ul li::before { content: '✓'; color: var(--accent3); font-weight: 700; flex-shrink: 0; }
+
+  /* ── HELPERS GRID ── */
+  .helpers-section { background: var(--surface); }
+
+  .helpers-header {
+    max-width: 1100px;
+    margin: 0 auto 50px;
+    display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px;
+  }
+
+  .categories-filter {
+    display: flex; flex-wrap: wrap; gap: 8px;
+  }
+
+  .cat-btn {
+    padding: 7px 16px;
+    border-radius: 100px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .cat-btn.active, .cat-btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  .helpers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    max-width: 1100px;
+    margin: 0 auto 32px;
+  }
+
+  .helper-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .helper-card::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(108,99,255,0.05), transparent);
+    opacity: 0;
+    transition: opacity 0.25s;
+  }
+
+  .helper-card:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: 0 8px 30px rgba(108,99,255,0.15); }
+  .helper-card:hover::before { opacity: 1; }
+
+  .helper-icon { font-size: 1.8rem; margin-bottom: 10px; }
+
+  .helper-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.88rem;
+    margin-bottom: 6px;
+    line-height: 1.3;
+  }
+
+  .helper-tag {
+    font-size: 0.7rem;
+    color: var(--accent);
+    background: rgba(108,99,255,0.12);
+    padding: 2px 8px;
+    border-radius: 100px;
+    display: inline-block;
+  }
+
+  /* ── DEMO CHAT ── */
+  .demo-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .demo-text .section-title { margin-bottom: 16px; }
+
+  .demo-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .demo-list li {
+    display: flex; align-items: flex-start; gap: 12px;
+    font-size: 0.95rem; color: var(--muted); line-height: 1.5;
+  }
+
+  .demo-list li .check {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: rgba(67,233,123,0.15);
+    border: 1px solid rgba(67,233,123,0.3);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.65rem; color: var(--accent3);
+    flex-shrink: 0;
+  }
+
+  .chat-demo {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+
+  .chat-header {
+    background: var(--surface2);
+    padding: 14px 18px;
+    display: flex; align-items: center; gap: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .chat-avatar {
+    width: 34px; height: 34px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), #ff6bff);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+  }
+
+  .chat-info h4 {
+    font-size: 0.85rem; font-weight: 700;
+    font-family: 'Syne', sans-serif;
+  }
+
+  .chat-info p { font-size: 0.7rem; color: var(--accent3); }
+
+  .chat-messages { padding: 18px; display: flex; flex-direction: column; gap: 14px; min-height: 240px; }
+
+  .msg {
+    max-width: 82%;
+    padding: 12px 16px;
+    border-radius: 14px;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s;
+  }
+
+  .msg.visible { opacity: 1; transform: translateY(0); }
+
+  .msg.user {
+    background: var(--accent);
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+  }
+
+  .msg.ai {
+    background: var(--surface2);
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+    color: var(--text);
+  }
+
+  .msg.typing {
+    background: var(--surface2);
+    align-self: flex-start;
+    padding: 14px 18px;
+  }
+
+  .dots span {
+    display: inline-block;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--muted);
+    margin: 0 2px;
+    animation: bounce 1.2s infinite;
+  }
+
+  .dots span:nth-child(2) { animation-delay: 0.2s; }
+  .dots span:nth-child(3) { animation-delay: 0.4s; }
+
+  @keyframes bounce {
+    0%, 60%, 100% { transform: translateY(0); }
+    30% { transform: translateY(-6px); }
+  }
+
+  /* ── STATS ── */
+  .stats-band {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 60px 5%;
+  }
+
+  .stats-grid {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+
+  .stat-card {
+    background: var(--card);
+    padding: 36px;
+    text-align: center;
+  }
+
+  .stat-card:first-child { border-radius: 16px 0 0 16px; }
+  .stat-card:last-child { border-radius: 0 16px 16px 0; }
+
+  .stat-num {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    background: linear-gradient(135deg, #fff, var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .stat-label { font-size: 0.85rem; color: var(--muted); font-weight: 400; }
+
+  /* ── TESTIMONIALS ── */
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    max-width: 1000px;
+    margin: 40px auto 0;
+  }
+
+  .review-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    transition: border-color 0.2s;
+  }
+
+  .review-card:hover { border-color: rgba(108,99,255,0.4); }
+
+  .review-stars { color: #ffd700; font-size: 0.8rem; margin-bottom: 14px; letter-spacing: 2px; }
+
+  .review-text {
+    font-size: 0.9rem;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+
+  .reviewer {
+    display: flex; align-items: center; gap: 12px;
+  }
+
+  .reviewer-avatar {
+    width: 38px; height: 38px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 0.85rem;
+    flex-shrink: 0;
+  }
+
+  .reviewer-name { font-weight: 700; font-size: 0.88rem; }
+  .reviewer-role { font-size: 0.75rem; color: var(--muted); }
+
+  /* ── PRICING ── */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 960px;
+    margin: 50px auto 0;
+    align-items: start;
+  }
+
+  .plan-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 36px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s;
+  }
+
+  .plan-card:hover { transform: translateY(-4px); }
+
+  .plan-card.featured {
+    border-color: var(--accent);
+    background: rgba(108,99,255,0.06);
+  }
+
+  .plan-card.featured::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), #ff6bff);
+  }
+
+  .plan-badge {
+    background: var(--accent);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 100px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 16px;
+  }
+
+  .plan-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .plan-price {
+    margin: 20px 0;
+  }
+
+  .plan-price .amount {
+    font-family: 'Syne', sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1;
+  }
+
+  .plan-price .currency { font-size: 1.5rem; vertical-align: top; margin-top: 8px; display: inline-block; }
+  .plan-price .period { font-size: 0.85rem; color: var(--muted); }
+
+  .plan-desc { font-size: 0.85rem; color: var(--muted); margin-bottom: 24px; line-height: 1.5; }
+
+  .plan-features {
+    list-style: none;
+    display: flex; flex-direction: column; gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .plan-features li {
+    font-size: 0.85rem;
+    color: var(--muted);
+    display: flex; align-items: center; gap: 10px;
+  }
+
+  .plan-features li::before {
+    content: '✓';
+    color: var(--accent3);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .plan-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+  }
+
+  .plan-btn.primary { background: var(--accent); color: #fff; }
+  .plan-btn.primary:hover { background: #7d76ff; transform: translateY(-1px); }
+  .plan-btn.outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
+  .plan-btn.outline:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ── FAQ ── */
+  .faq-list {
+    max-width: 700px;
+    margin: 40px auto 0;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+
+  .faq-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .faq-q {
+    padding: 20px 24px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 12px;
+    user-select: none;
+    transition: color 0.2s;
+  }
+
+  .faq-q:hover { color: var(--accent); }
+
+  .faq-icon {
+    font-size: 1.2rem;
+    color: var(--muted);
+    flex-shrink: 0;
+    transition: transform 0.3s;
+  }
+
+  .faq-item.open .faq-icon { transform: rotate(45deg); color: var(--accent); }
+
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.7;
+  }
+
+  .faq-a p { padding: 0 24px 20px; }
+  .faq-item.open .faq-a { max-height: 200px; }
+
+  /* ── CTA FINAL ── */
+  .cta-final {
+    text-align: center;
+    padding: 100px 5%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-final::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(108,99,255,0.18) 0%, transparent 70%);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  .cta-final .section-title {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    max-width: 700px;
+    margin: 16px auto 28px;
+  }
+
+  .cta-final .section-desc { margin: 0 auto 40px; text-align: center; }
+
+  .cta-guarantee {
+    margin-top: 28px;
+    font-size: 0.82rem;
+    color: var(--muted);
+    display: flex; align-items: center; gap: 8px; justify-content: center; flex-wrap: wrap;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 40px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  footer p { font-size: 0.8rem; color: var(--muted); }
+
+  footer .footer-links {
+    display: flex; gap: 24px; flex-wrap: wrap;
+  }
+
+  footer .footer-links a { font-size: 0.8rem; color: var(--muted); transition: color 0.2s; }
+  footer .footer-links a:hover { color: var(--accent); }
+
+  /* ── MODAL ── */
+  .modal-overlay {
+    position: fixed; inset: 0; z-index: 1000;
+    background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(6px);
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s;
+  }
+
+  .modal-overlay.show { opacity: 1; pointer-events: all; }
+
+  .modal {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    max-width: 480px;
+    width: 100%;
+    padding: 40px;
+    transform: translateY(20px);
+    transition: transform 0.25s;
+  }
+
+  .modal-overlay.show .modal { transform: translateY(0); }
+
+  .modal h3 { font-size: 1.6rem; font-weight: 800; margin-bottom: 8px; }
+  .modal p { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; line-height: 1.5; }
+
+  .modal input, .modal select {
+    width: 100%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.92rem;
+    margin-bottom: 12px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .modal input:focus, .modal select:focus { border-color: var(--accent); }
+
+  .modal-close {
+    position: absolute;
+    top: 16px; right: 20px;
+    background: none; border: none;
+    color: var(--muted); font-size: 1.5rem;
+    cursor: pointer; line-height: 1;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .problem-solution { grid-template-columns: 1fr; }
+    .demo-section { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: 1fr; }
+    .stat-card:first-child, .stat-card:last-child { border-radius: 0; }
+    .stat-card:first-child { border-radius: 16px 16px 0 0; }
+    .stat-card:last-child { border-radius: 0 0 16px 16px; }
+    nav .nav-cta { font-size: 0.78rem; padding: 8px 14px; }
+    .helpers-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* Count animation */
+  .count-up { transition: all 0.1s; }
+
+  /* Helper card category hidden */
+  .helper-card[data-cat] { display: flex; flex-direction: column; }
+  .helper-card.hidden { display: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo"><div class="dot"></div> AI Helpers</div>
+  <a href="#pricing" class="nav-cta">Get Started →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">🚀 Now live — <span>70 AI Helpers</span> ready to deploy instantly</div>
+
+  <p class="hero-problem">
+    You tried AI. Typed <em>"write me an ad."</em><br>
+    Got generic, forgettable output.<br>
+    That's because you used a generalist prompt.
+  </p>
+
+  <div class="hero-divider">↓</div>
+
+  <h1>
+    Meet Your<br>
+    <span class="highlight">AI Workforce.</span>
+    <span class="num">70 Experts.</span>
+  </h1>
+
+  <p class="hero-sub">
+    One specialized AI Helper for every business job — copywriting, sales, support, strategy, and more. No setup. Start in minutes.
+  </p>
+
+  <div class="hero-actions">
+    <button class="btn-primary" onclick="openModal()">Deploy Your AI Team →</button>
+    <a href="#how-it-works" class="btn-secondary">See How It Works</a>
+  </div>
+
+  <div class="hero-social-proof">
+    <div class="avatars">
+      <span>MK</span><span>JR</span><span>AL</span><span>TB</span><span>+</span>
+    </div>
+    <span><strong style="color:var(--text)">70,000+</strong> business owners already deployed their AI workforce</span>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker" id="ticker">
+    <div class="ticker-item"><span class="icon">✍️</span> Ad Copywriter</div>
+    <div class="ticker-item"><span class="icon">📧</span> Email Marketer</div>
+    <div class="ticker-item"><span class="icon">🛒</span> Sales Closer</div>
+    <div class="ticker-item"><span class="icon">🎯</span> Lead Generator</div>
+    <div class="ticker-item"><span class="icon">📱</span> Social Media Manager</div>
+    <div class="ticker-item"><span class="icon">💬</span> Customer Support</div>
+    <div class="ticker-item"><span class="icon">📊</span> Market Analyst</div>
+    <div class="ticker-item"><span class="icon">🧾</span> Invoice Writer</div>
+    <div class="ticker-item"><span class="icon">🔍</span> SEO Specialist</div>
+    <div class="ticker-item"><span class="icon">🤝</span> Negotiation Coach</div>
+    <div class="ticker-item"><span class="icon">📣</span> Brand Strategist</div>
+    <div class="ticker-item"><span class="icon">🧠</span> Business Consultant</div>
+    <!-- Duplicate for seamless loop -->
+    <div class="ticker-item"><span class="icon">✍️</span> Ad Copywriter</div>
+    <div class="ticker-item"><span class="icon">📧</span> Email Marketer</div>
+    <div class="ticker-item"><span class="icon">🛒</span> Sales Closer</div>
+    <div class="ticker-item"><span class="icon">🎯</span> Lead Generator</div>
+    <div class="ticker-item"><span class="icon">📱</span> Social Media Manager</div>
+    <div class="ticker-item"><span class="icon">💬</span> Customer Support</div>
+    <div class="ticker-item"><span class="icon">📊</span> Market Analyst</div>
+    <div class="ticker-item"><span class="icon">🧾</span> Invoice Writer</div>
+    <div class="ticker-item"><span class="icon">🔍</span> SEO Specialist</div>
+    <div class="ticker-item"><span class="icon">🤝</span> Negotiation Coach</div>
+    <div class="ticker-item"><span class="icon">📣</span> Brand Strategist</div>
+    <div class="ticker-item"><span class="icon">🧠</span> Business Consultant</div>
+  </div>
+</div>
+
+<!-- PROBLEM VS SOLUTION -->
+<section style="background:var(--bg); text-align:center;">
+  <div class="section-label">The Difference</div>
+  <h2 class="section-title" style="margin:0 auto 40px; max-width:600px">Generic AI vs. <span style="color:var(--accent)">Specialized Helpers</span></h2>
+  <div class="problem-solution">
+    <div class="ps-card bad">
+      <h3>❌ Generic AI (ChatGPT)</h3>
+      <ul>
+        <li>One-size-fits-all prompts</li>
+        <li>Vague, watered-down output</li>
+        <li>You write the instructions every time</li>
+        <li>No business context or expertise</li>
+        <li>Wastes time refining bad results</li>
+        <li>Sounds like everyone else's copy</li>
+      </ul>
+    </div>
+    <div class="ps-card good">
+      <h3>✅ AI Helpers</h3>
+      <ul>
+        <li>Expert trained for one specific role</li>
+        <li>Razor-sharp, actionable output</li>
+        <li>Zero setup — just ask your question</li>
+        <li>Deep domain expertise baked in</li>
+        <li>First-attempt quality, every time</li>
+        <li>Sounds like a real pro wrote it</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS / DEMO -->
+<section id="how-it-works">
+  <div class="demo-section">
+    <div class="demo-text">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Pick a Helper.<br>Ask. <span style="color:var(--accent3)">Done.</span></h2>
+      <p class="section-desc">Each Helper is a pre-built AI expert with deep training in its specific role. No prompts to write. No settings to configure.</p>
+      <ul class="demo-list">
+        <li><div class="check">1</div><span><strong style="color:var(--text)">Browse 70 Helpers</strong> — filter by role, industry, or task</span></li>
+        <li><div class="check">2</div><span><strong style="color:var(--text)">Pick your expert</strong> — Ad Copywriter, Sales Closer, SEO Specialist, etc.</span></li>
+        <li><div class="check">3</div><span><strong style="color:var(--text)">Ask your question</strong> — get a pro-level answer instantly</span></li>
+        <li><div class="check">4</div><span><strong style="color:var(--text)">Publish, send, or act</strong> — output is ready to use, no editing needed</span></li>
+      </ul>
+    </div>
+
+    <div class="chat-demo">
+      <div class="chat-header">
+        <div class="chat-avatar">✍️</div>
+        <div class="chat-info">
+          <h4>Ad Copywriter</h4>
+          <p>● Online — AI Helper</p>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HELPERS GRID -->
+<section class="helpers-section" id="helpers">
+  <div class="helpers-header">
+    <div>
+      <div class="section-label">All 70 Helpers</div>
+      <h2 class="section-title" style="margin-bottom:0">Your AI Workforce</h2>
+    </div>
+    <div class="categories-filter">
+      <button class="cat-btn active" onclick="filterHelpers('all', this)">All</button>
+      <button class="cat-btn" onclick="filterHelpers('marketing', this)">Marketing</button>
+      <button class="cat-btn" onclick="filterHelpers('sales', this)">Sales</button>
+      <button class="cat-btn" onclick="filterHelpers('support', this)">Support</button>
+      <button class="cat-btn" onclick="filterHelpers('strategy', this)">Strategy</button>
+      <button class="cat-btn" onclick="filterHelpers('content', this)">Content</button>
+      <button class="cat-btn" onclick="filterHelpers('ops', this)">Operations</button>
+    </div>
+  </div>
+  <div class="helpers-grid" id="helpersGrid"></div>
+</section>
+
+<!-- STATS -->
+<div class="stats-band">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-num" data-target="70">0</div>
+      <div class="stat-label">Specialized AI Helpers</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num" data-target="70000" data-suffix="K+">0</div>
+      <div class="stat-label">Business Owners Using AI Helpers</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num" data-target="2">0</div>
+      <div class="stat-label">Minutes to Deploy Your First Helper</div>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section style="text-align:center;">
+  <div class="section-label">What Owners Say</div>
+  <h2 class="section-title">Real Results From Real Businesses</h2>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"I used the Ad Copywriter Helper to rewrite my Facebook ad. CTR went from 0.8% to 3.2% overnight. It sounds like a real copywriter wrote it — not a robot."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar" style="background:linear-gradient(135deg,#6c63ff,#ff6bff)">MK</div>
+        <div>
+          <div class="reviewer-name">Marcus K.</div>
+          <div class="reviewer-role">E-commerce Store Owner</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"The Sales Closer Helper helped me convert 4 leads I'd given up on. It gave me word-for-word scripts. I closed ₦800,000 in deals that week."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">JR</div>
+        <div>
+          <div class="reviewer-name">James R.</div>
+          <div class="reviewer-role">B2B Services Founder</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"I run a small hotel. The Customer Support Helper handles guest complaints better than I do. Saves me 2 hours every day and guests love the responses."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar" style="background:linear-gradient(135deg,#ff6b6b,#ffd700)">AL</div>
+        <div>
+          <div class="reviewer-name">Adaeze L.</div>
+          <div class="reviewer-role">Hotel Manager, Lagos</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="background:var(--surface); text-align:center;">
+  <div class="section-label">Simple Pricing</div>
+  <h2 class="section-title">Hire Your AI Workforce Today</h2>
+  <p class="section-desc" style="margin:0 auto">One plan includes all 70 Helpers. No per-helper fees, no hidden costs.</p>
+
+  <div class="pricing-grid">
+    <div class="plan-card">
+      <div class="plan-name">Starter</div>
+      <div class="plan-price">
+        <span class="currency">$</span><span class="amount">19</span>
+        <div class="period">per month</div>
+      </div>
+      <p class="plan-desc">Perfect for solopreneurs testing the system.</p>
+      <ul class="plan-features">
+        <li>15 AI Helpers</li>
+        <li>Unlimited questions per Helper</li>
+        <li>Email support</li>
+        <li>New Helpers added monthly</li>
+      </ul>
+      <button class="plan-btn outline" onclick="openModal()">Get Started</button>
+    </div>
+
+    <div class="plan-card featured">
+      <div class="plan-badge">Most Popular</div>
+      <div class="plan-name">Business</div>
+      <div class="plan-price">
+        <span class="currency">$</span><span class="amount">49</span>
+        <div class="period">per month</div>
+      </div>
+      <p class="plan-desc">All 70 Helpers. Everything your business needs.</p>
+      <ul class="plan-features">
+        <li>All 70 AI Helpers</li>
+        <li>Unlimited questions</li>
+        <li>Priority support</li>
+        <li>New Helpers added monthly</li>
+        <li>Custom helper requests</li>
+        <li>Team access (up to 3 users)</li>
+      </ul>
+      <button class="plan-btn primary" onclick="openModal()">Deploy Your AI Team →</button>
+    </div>
+
+    <div class="plan-card">
+      <div class="plan-name">Agency</div>
+      <div class="plan-price">
+        <span class="currency">$</span><span class="amount">149</span>
+        <div class="period">per month</div>
+      </div>
+      <p class="plan-desc">For agencies managing multiple client businesses.</p>
+      <ul class="plan-features">
+        <li>All 70 AI Helpers</li>
+        <li>Unlimited team members</li>
+        <li>White-label option</li>
+        <li>Dedicated account manager</li>
+        <li>API access</li>
+        <li>Custom Helpers built for you</li>
+      </ul>
+      <button class="plan-btn outline" onclick="openModal()">Contact Sales</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div style="text-align:center; margin-bottom:10px;">
+    <div class="section-label">FAQ</div>
+    <h2 class="section-title">Common Questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What exactly is an AI Helper? <span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>An AI Helper is a pre-configured AI expert trained deeply for one specific business role — like Ad Copywriter, Sales Closer, or Email Marketer. Instead of writing prompts from scratch, you just ask your question and get expert-quality output immediately.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Do I need any technical skills? <span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>None at all. If you can send a WhatsApp message, you can use AI Helpers. Just pick the Helper you need and type your question. No setup, no coding, no prompting knowledge required.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How is this different from ChatGPT? <span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>ChatGPT is a generalist — it knows a little about everything but excels at nothing specific. Each AI Helper is trained to master ONE role. The output quality is dramatically better because the AI knows exactly what you need before you finish asking.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Can I cancel anytime? <span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>Yes. Cancel anytime with no questions asked. We're confident you'll stay once you see results — but we never lock you in.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Are new Helpers added regularly? <span class="faq-icon">+</span></div>
+      <div class="faq-a"><p>Yes! We add new Helpers every month based on what our users need. Business Plan and Agency Plan users can also submit custom Helper requests.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="section-label">Get Started</div>
+  <h2 class="section-title">Stop Prompting.<br>Start <span style="color:var(--accent)">Deploying.</span></h2>
+  <p class="section-desc">70 experts. Every business role covered. Ready in 2 minutes.</p>
+  <button class="btn-primary" style="font-size:1.1rem; padding:18px 44px;" onclick="openModal()">Deploy My AI Workforce →</button>
+  <div class="cta-guarantee">🔒 No credit card required to start &nbsp;·&nbsp; 7-day free trial &nbsp;·&nbsp; Cancel anytime</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="nav-logo"><div class="dot"></div> AI Helpers</div>
+  <p>© 2025 AI Helpers. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Contact</a>
+    <a href="#pricing">Pricing</a>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOut(event)">
+  <div class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <h3>🚀 Deploy Your AI Team</h3>
+    <p>Start your 7-day free trial. No credit card needed.</p>
+    <input type="text" placeholder="Your Full Name" id="mName">
+    <input type="email" placeholder="Business Email" id="mEmail">
+    <select id="mPlan">
+      <option value="">Select Your Plan</option>
+      <option value="starter">Starter — $19/mo (15 Helpers)</option>
+      <option value="business">Business — $49/mo (All 70 Helpers) ⭐</option>
+      <option value="agency">Agency — $149/mo (White-label)</option>
+    </select>
+    <button class="btn-primary" style="width:100%; margin-top:6px;" onclick="handleSignup()">Start Free Trial →</button>
+    <p style="font-size:0.75rem; text-align:center; margin-top:14px; margin-bottom:0;">🔒 Secure &nbsp;·&nbsp; No card required &nbsp;·&nbsp; Cancel anytime</p>
+  </div>
+</div>
+
+<script>
+  // ── HELPERS DATA ──
+  const helpers = [
+    { icon:'✍️', name:'Ad Copywriter', cat:'marketing' },
+    { icon:'📧', name:'Email Marketer', cat:'marketing' },
+    { icon:'📱', name:'Social Media Manager', cat:'marketing' },
+    { icon:'🔍', name:'SEO Specialist', cat:'marketing' },
+    { icon:'📣', name:'Brand Strategist', cat:'marketing' },
+    { icon:'🎯', name:'Lead Generator', cat:'marketing' },
+    { icon:'📰', name:'Press Release Writer', cat:'marketing' },
+    { icon:'🎨', name:'Creative Director', cat:'marketing' },
+    { icon:'📊', name:'Media Buyer', cat:'marketing' },
+    { icon:'🛒', name:'Sales Closer', cat:'sales' },
+    { icon:'🤝', name:'Negotiation Coach', cat:'sales' },
+    { icon:'📞', name:'Cold Caller Script', cat:'sales' },
+    { icon:'💼', name:'Pitch Deck Writer', cat:'sales' },
+    { icon:'🧾', name:'Proposal Writer', cat:'sales' },
+    { icon:'📈', name:'Upsell Strategist', cat:'sales' },
+    { icon:'🎁', name:'Offer Creator', cat:'sales' },
+    { icon:'🔁', name:'Retention Manager', cat:'sales' },
+    { icon:'💬', name:'Customer Support Agent', cat:'support' },
+    { icon:'😤', name:'Complaint Handler', cat:'support' },
+    { icon:'🌟', name:'Review Responder', cat:'support' },
+    { icon:'🛠️', name:'Refund Negotiator', cat:'support' },
+    { icon:'📋', name:'FAQ Builder', cat:'support' },
+    { icon:'💡', name:'Onboarding Specialist', cat:'support' },
+    { icon:'🧠', name:'Business Consultant', cat:'strategy' },
+    { icon:'📉', name:'Cost Optimizer', cat:'strategy' },
+    { icon:'🏆', name:'Competitive Analyst', cat:'strategy' },
+    { icon:'🌍', name:'Market Researcher', cat:'strategy' },
+    { icon:'💰', name:'Pricing Strategist', cat:'strategy' },
+    { icon:'📅', name:'Launch Planner', cat:'strategy' },
+    { icon:'🔮', name:'Growth Hacker', cat:'strategy' },
+    { icon:'⚖️', name:'Risk Advisor', cat:'strategy' },
+    { icon:'📖', name:'Blog Writer', cat:'content' },
+    { icon:'🎙️', name:'Podcast Script Writer', cat:'content' },
+    { icon:'🎬', name:'Video Script Writer', cat:'content' },
+    { icon:'🐦', name:'Tweet Writer', cat:'content' },
+    { icon:'📸', name:'Caption Writer', cat:'content' },
+    { icon:'📑', name:'Case Study Writer', cat:'content' },
+    { icon:'📙', name:'Ebook Writer', cat:'content' },
+    { icon:'🔗', name:'LinkedIn Post Writer', cat:'content' },
+    { icon:'📌', name:'Newsletter Writer', cat:'content' },
+    { icon:'🗓️', name:'Content Calendar Builder', cat:'content' },
+    { icon:'🏭', name:'Operations Manager', cat:'ops' },
+    { icon:'📦', name:'Inventory Planner', cat:'ops' },
+    { icon:'🚚', name:'Logistics Coordinator', cat:'ops' },
+    { icon:'🧑‍💼', name:'HR Assistant', cat:'ops' },
+    { icon:'💵', name:'Payroll Advisor', cat:'ops' },
+    { icon:'🔐', name:'Privacy Policy Writer', cat:'ops' },
+    { icon:'🤖', name:'Automation Planner', cat:'ops' },
+    { icon:'📝', name:'Contract Drafter', cat:'ops' },
+    { icon:'🏗️', name:'Project Manager', cat:'ops' },
+    { icon:'🧑‍🏫', name:'Training Designer', cat:'ops' },
+    { icon:'🌐', name:'Website Copywriter', cat:'marketing' },
+    { icon:'📲', name:'WhatsApp Marketer', cat:'marketing' },
+    { icon:'🎪', name:'Event Promoter', cat:'marketing' },
+    { icon:'🤑', name:'Discount Strategist', cat:'sales' },
+    { icon:'🛍️', name:'Product Describer', cat:'content' },
+    { icon:'💳', name:'Payment Flow Advisor', cat:'ops' },
+    { icon:'🌱', name:'Startup Advisor', cat:'strategy' },
+    { icon:'🏠', name:'Real Estate Marketer', cat:'marketing' },
+    { icon:'🩺', name:'Healthcare Communicator', cat:'support' },
+    { icon:'🍽️', name:'Restaurant Marketer', cat:'marketing' },
+    { icon:'🎓', name:'EdTech Marketer', cat:'marketing' },
+    { icon:'✈️', name:'Travel Copywriter', cat:'content' },
+    { icon:'🛡️', name:'Brand Protector', cat:'strategy' },
+    { icon:'🧩', name:'Product Launch Expert', cat:'strategy' },
+    { icon:'📡', name:'Influencer Manager', cat:'marketing' },
+    { icon:'📬', name:'Cold Email Specialist', cat:'sales' },
+    { icon:'🧪', name:'A/B Test Designer', cat:'marketing' },
+    { icon:'🧭', name:'Customer Journey Mapper', cat:'strategy' },
+    { icon:'📳', name:'SMS Campaign Writer', cat:'marketing' },
+  ];
+
+  function renderHelpers(cat = 'all') {
+    const grid = document.getElementById('helpersGrid');
+    grid.innerHTML = '';
+    helpers.forEach(h => {
+      if (cat !== 'all' && h.cat !== cat) return;
+      const card = document.createElement('div');
+      card.className = 'helper-card';
+      card.setAttribute('data-cat', h.cat);
+      card.innerHTML = `<div class="helper-icon">${h.icon}</div>
+        <div class="helper-name">${h.name}</div>
+        <div class="helper-tag">${h.cat}</div>`;
+      card.onclick = () => openHelperChat(h);
+      grid.appendChild(card);
+    });
+  }
+
+  function filterHelpers(cat, btn) {
+    document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderHelpers(cat);
+  }
+
+  renderHelpers();
+
+  // ── CHAT DEMO ──
+  const conversation = [
+    { role: 'user', text: "Write a Facebook ad for my handmade shoe business." },
+    { role: 'ai', text: "👟 <strong>Stop wearing average shoes.</strong><br><br>Our handmade leather shoes are built for people who refuse to blend in. Every pair takes 3 days to craft. Zero shortcuts.<br><br>Limited stock this week → <em>DM us now</em>" },
+  ];
+
+  function runChatDemo() {
+    const container = document.getElementById('chatMessages');
+    container.innerHTML = '';
+    let i = 0;
+
+    function showNext() {
+      if (i >= conversation.length) {
+        setTimeout(() => {
+          container.innerHTML = '';
+          i = 0;
+          showNext();
+        }, 4000);
+        return;
+      }
+      const m = conversation[i];
+      if (m.role === 'ai') {
+        // show typing first
+        const typing = document.createElement('div');
+        typing.className = 'msg typing';
+        typing.innerHTML = `<div class="dots"><span></span><span></span><span></span></div>`;
+        container.appendChild(typing);
+        setTimeout(() => {
+          container.removeChild(typing);
+          addMsg(m.role, m.text);
+          i++;
+          setTimeout(showNext, 1200);
+        }, 1400);
+      } else {
+        addMsg(m.role, m.text);
+        i++;
+        setTimeout(showNext, 800);
+      }
+    }
+
+    function addMsg(role, text) {
+      const div = document.createElement('div');
+      div.className = `msg ${role}`;
+      div.innerHTML = text;
+      container.appendChild(div);
+      requestAnimationFrame(() => div.classList.add('visible'));
+      container.scrollTop = container.scrollHeight;
+    }
+
+    showNext();
+  }
+
+  runChatDemo();
+
+  // ── STATS COUNT UP ──
+  function countUp(el, target, suffix = '') {
+    const isLarge = target >= 1000;
+    const display = isLarge ? Math.round(target / 1000) : target;
+    const displaySuffix = isLarge ? 'K+' : (suffix || '');
+    let start = 0;
+    const step = Math.ceil(display / 60);
+    const timer = setInterval(() => {
+      start += step;
+      if (start >= display) {
+        start = display;
+        clearInterval(timer);
+      }
+      el.textContent = start + displaySuffix;
+    }, 20);
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const el = e.target;
+        countUp(el, parseInt(el.dataset.target), el.dataset.suffix || '');
+        observer.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('[data-target]').forEach(el => observer.observe(el));
+
+  // ── FAQ ──
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // ── MODAL ──
+  function openModal() {
+    document.getElementById('modalOverlay').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    document.getElementById('modalOverlay').classList.remove('show');
+    document.body.style.overflow = '';
+  }
+
+  function closeModalOut(e) {
+    if (e.target === document.getElementById('modalOverlay')) closeModal();
+  }
+
+  function openHelperChat(h) {
+    document.getElementById('mPlan').value = 'business';
+    openModal();
+  }
+
+  function handleSignup() {
+    const name = document.getElementById('mName').value.trim();
+    const email = document.getElementById('mEmail').value.trim();
+    const plan = document.getElementById('mPlan').value;
+    if (!name || !email || !plan) {
+      alert('Please fill in all fields.');
+      return;
+    }
+    const modal = document.querySelector('.modal');
+    modal.innerHTML = `
+      <div style="text-align:center; padding:20px 0">
+        <div style="font-size:3rem; margin-bottom:16px">🎉</div>
+        <h3 style="margin-bottom:12px">You're In, ${name.split(' ')[0]}!</h3>
+        <p style="color:var(--muted); line-height:1.6">Check <strong style="color:var(--text)">${email}</strong> for your access link. Your AI workforce is ready to deploy.</p>
+        <button class="btn-primary" style="margin-top:24px; width:100%" onclick="closeModal()">Close</button>
+      </div>`;
+  }
+
+  // ── SCROLL REVEAL ──
+  const revealObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('section > *, .stats-band, .ticker-wrap').forEach(el => {
+    if (!el.closest('.hero')) {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(24px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      revealObs.observe(el);
+    }
+  });
+</script>
+</body>
+</html>
